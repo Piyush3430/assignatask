@@ -1,0 +1,101 @@
+.developer-dash h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.dash-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.dev-task-card {
+  cursor: pointer;
+}
+
+.dev-task-card .task-card-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.expand-icon {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.task-expanded {
+  padding-top: 1rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.task-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.subtasks-section h4,
+.bugs-section h4 {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
+}
+
+.subtask-list {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.subtask-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.subtask-item:last-child {
+  border-bottom: none;
+}
+
+.subtask-item label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.subtask-item input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent);
+}
+
+.subtask-item .done {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.bugs-section {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.bug-list {
+  list-style: none;
+}
+
+.bug-item {
+  padding: 0.5rem 0.75rem;
+  background: var(--danger-soft);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.bug-item strong {
+  color: var(--danger);
+}
